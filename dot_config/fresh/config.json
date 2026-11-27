@@ -1,0 +1,37 @@
+{
+  "plugins": {
+    "orchestrator": {
+      "settings": {
+        "autoOpenDock": "never"
+      },
+      "enabled": true
+    }
+  },
+  "theme": "builtin://dracula",
+  "editor": {
+    "show_vertical_scrollbar": false,
+    "status_bar": {
+      "left": ["{trust}", "{remote}", "{terminal_restart}", "{cursor}", "{diagnostics}", "{cursor_count}", "{search_nav}", "{messages}"],
+      "right": ["{workboard:attention}", "{read_only}", "{line_ending}", "{encoding}", "{language}", "{lsp}", "{warnings}", "{update}", "{palette}"]
+    }
+  },
+  "locale": "en",
+  "file_explorer": {
+    "show_hidden": true,
+    "show_gitignored": true
+  },
+  "keybindings": [
+    {
+      "key": "Down",
+      "modifiers": ["ctrl"],
+      "action": "move_to_paragraph_down",
+      "when": "normal"
+    },
+    {
+      "key": "Up",
+      "modifiers": ["ctrl"],
+      "action": "move_to_paragraph_up",
+      "when": "normal"
+    }
+  ]
+}

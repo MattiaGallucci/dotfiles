@@ -1,0 +1,4 @@
+[opener]
+edit = [
+  { run = '/home/mattia/.local/bin/fresh "$@"', block = true, desc = "fresh" },
+]
