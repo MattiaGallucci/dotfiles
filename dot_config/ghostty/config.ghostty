@@ -22,6 +22,7 @@ shell-integration-features = no-cursor
 font-thicken-strength = 0
 selection-foreground = cell-background
 selection-background = cell-foreground
+window-decoration = false
 
 # --- Notifiche ---
 notify-on-command-finish = unfocused
