@@ -19,3 +19,7 @@ end
 
 # Added by Antigravity CLI installer
 set -gx PATH "/home/mattia/.local/bin" $PATH
+
+#Alias
+abbr -a ls 'eza --long --header --icons --no-git --no-time --no-user --no-permissions'
+abbr -a ll 'eza --long --header --icons --git'
